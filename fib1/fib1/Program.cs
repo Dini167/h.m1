@@ -113,7 +113,7 @@ bundleCommand.SetHandler(async (FileInfo output, List<string> languages, string 
 
 // ------------------- 3. פקודת create-rsp -------------------
 var createRspCommand = new Command("create-rsp", "Create a response file for the bundle command");
-
+//dini
 createRspCommand.SetHandler(() =>
 {
     try
